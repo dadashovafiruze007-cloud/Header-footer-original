@@ -1,0 +1,157 @@
+.site-footer {
+  width: 100%;
+  background-color: var(--main-black);
+  padding: 120px 0;
+}
+.site-footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+}
+.site-footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+.site-footer-logo {
+  font-weight: 700;
+  font-size: 28px;
+  color: var(--main-white);
+  font-family: var(--main-rubik);
+  letter-spacing: -0.16px;
+}
+
+.site-footer-desc {
+  max-width: 274px;
+  line-height: 26px;
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--main-white);
+  opacity: 65%;
+}
+.site-footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-shrink: 0;
+}
+.site-footer-socials-link {
+  display: inline-flex;
+  transition: all 0.25s ease;
+  /* background-color: var(--main-gray); */
+  opacity: 0.8;
+  cursor: pointer;
+}
+.site-footer-socials-link:hover {
+  color: var(--main-green);
+  transform: translateY(-5px) scale(1.1);
+  opacity: 0.8;
+}
+.site-footer-socials-link:hover .site-footer-socials-icon {
+  filter: brightness(0) saturate(100%) invert(77%) sepia(35%) saturate(583%)
+    hue-rotate(84deg) brightness(91%) contrast(88%);
+}
+.site-footer-socials-icon {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+.site-footer-cols {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 81px;
+  flex: 1;
+}
+.site-footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.site-footer-col-title {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 26px;
+  color: var(--main-white);
+  opacity: 65%;
+}
+.site-footer-link,
+.site-footer-link:visited {
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 40px;
+  color: var(--main-white);
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+.site-footer-link:hover {
+  color: var(--main-green);
+  transform: translateX(3px);
+}
+
+/* Kicik desktop / Laptop (1250px ve asagi) */
+@media (max-width: 1250px) {
+  .site-footer-cols {
+    gap: 48px;
+  }
+  .site-footer-ink {
+    white-space: nowrap;
+  }
+}
+
+/*Tablet (992px ve asagi)*/
+@media (max-width: 992px) {
+  .site-footer {
+    padding: 80px 0;
+  }
+
+  .site-footer-inner {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .site-footer-logo {
+    font-size: 24px;
+  }
+
+  .site-footer-desc {
+    max-width: 100%;
+  }
+
+  .site-footer-cols {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+}
+
+/*Mobil (600px ve asagi)*/
+@media (max-width: 600px) {
+  .site-footer {
+    padding: 56px 0;
+  }
+
+  .site-footer-brand {
+    gap: 24px;
+  }
+
+  .site-footer-logo {
+    font-size: 20px;
+  }
+
+  .site-footer-cols {
+    flex-direction: column;
+    gap: 32px;
+
+    .site-footer-col {
+      gap: 12px;
+    }
+
+    .site-footer-link {
+      font-size: 15px;
+      line-height: 28px;
+    }
+  }
+}

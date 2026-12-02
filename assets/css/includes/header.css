@@ -1,0 +1,159 @@
+.site-header {
+  width: 100%;
+  padding: 25px 0;
+  background-color: var(--main-white);
+}
+.site-header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.site-header-inner-centered {
+  justify-content: center;
+  align-items: center;
+}
+.site-logo {
+  font-family: var(--main-rubik);
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.13px;
+  color: var(--main-black);
+}
+.site-navbar {
+  flex: 1;
+  min-width: 0;
+}
+.site-nav-list {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+}
+.site-nav-home {
+  margin-left: auto;
+}
+.site-nav-login {
+  margin-left: auto;
+}
+@keyframes navPop {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+.site-nav-link {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 26px;
+  color: var(--main-black);
+}
+.site-nav-link:hover {
+  color: #f04037;
+  animation: navPop 0.35s ease;
+}
+.site-nav-link.active {
+  color: #f04037;
+}
+
+/* Small desktop/ Laptop (1250px ve asagi)  */
+@media (max-width: 1250px) {
+  .site-header-inner {
+    gap: 15px;
+  }
+  .site-nav-list {
+    gap: 15px;
+    justify-content: flex-end;
+  }
+  .site-nav-home,
+  .site-nav-login {
+    margin-left: 0;
+  }
+}
+
+/*Tablet (992px ve asagi)*/
+@media (max-width: 992px) {
+  .site-header-inner {
+    gap: 12px;
+  }
+  .site-nav-list {
+    gap: 10px;
+  }
+  .site-nav-link,
+  .site-nav-login {
+    font-size: 14px;
+  }
+}
+
+/* Checkbox və ikon desktopda gizlidir */
+.menu-toggle,
+.hamburger {
+  display: none;
+}
+
+.hamburger {
+  align-items: center;
+  justify-content: center;
+  color: var(--main-black);
+  cursor: pointer;
+  z-index: 1001;
+}
+
+/* Mobil Rejim (768px və aşağı) */
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .site-navbar {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 260px;
+    height: 100vh;
+    background-color: var(--main-white);
+    box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+    padding: 80px 30px 30px;
+    display: flex;
+    flex-direction: column;
+    transition: right 0.3s ease;
+    z-index: 1000;
+  }
+
+  /* JavaScript olmadan klikləyəndə menyunu açır */
+  .menu-toggle:checked ~ .site-navbar {
+    right: 0;
+  }
+
+  .site-nav-list {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .site-nav-home,
+  .site-nav-login {
+    margin-left: 0;
+  }
+}
+
+/*Mobil (600px ve asagi)*/
+@media (max-width: 600px) {
+  .site-header {
+    padding: 16px 0;
+  }
+
+  .site-logo {
+    font-size: 20px;
+  }
+
+  .site-nav-link {
+    font-size: 14px;
+    line-height: 20px;
+  }
+}
